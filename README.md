@@ -1,0 +1,2 @@
+# Real-Time-Chord-Progression-Recommender-System-Using-Pattern-Mining-and-Live-Music-Analytics-
+Real-time chord progression recommender system that analyzes trending Spotify songs using web scraping, harmonic analysis, Roman numeral conversion, and pattern mining. The system generates theory-based chord suggestions and visual analytics to support music composition, creativity, and harmonic trend analysis.
