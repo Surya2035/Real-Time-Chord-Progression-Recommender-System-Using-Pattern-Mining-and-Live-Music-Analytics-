@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chord Recommendation Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>🎵 Kworb India Weekly Top 10 Songs</h1>
+  <table>
+    <tr><th>Rank</th><th>Title</th><th>Artist</th></tr>
+    {% for song in top_songs %}
+    <tr>
+      <td>{{ song.rank }}</td>
+      <td>{{ song.title }}</td>
+      <td>{{ song.artist }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  <br>
+  <a href="/analyze" class="button">View Top 3 Chord Analysis →</a>
+</body>
+</html>

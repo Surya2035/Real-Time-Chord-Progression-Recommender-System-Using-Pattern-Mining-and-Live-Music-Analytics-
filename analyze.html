@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chord Analysis</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>🎶 Chord Progression Analysis — Top 3 Songs</h1>
+
+  {% for r in results %}
+  <div class="card">
+    <h2>{{ r.title }} — {{ r.artist }}</h2>
+    <p><b>Genre:</b> {{ r.genre }} | <b>Scale:</b> {{ r.scale }}</p>
+    <p><b>Chord Progression:</b> {{ r.chords }}</p>
+    <p><b>Roman Sequence:</b> {{ r.roman }}</p>
+    <p><b>Frequent Pattern:</b> {{ r.pattern }}</p>
+    <p><b>Recommended Chords:</b> {{ r.recommended }}</p>
+  </div>
+  {% endfor %}
+
+  <a href="/" class="button">← Back to Top 10</a>
+</body>
+</html>
